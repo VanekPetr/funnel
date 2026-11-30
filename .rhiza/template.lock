@@ -1,11 +1,12 @@
-sha: 2583ac7bd2d6e9f37a750b748483483fff90f5b9
+sha: caa196660ef1045e42e9228d2f28e123e0a84281
 repo: jebel-quant/rhiza
 host: github
-ref: v1.14.0
+ref: v1.14.2
 include: []
 exclude:
 - SECURITY.md
 - .github/CONFIG.md
+- .github/workflows/rhiza_sync.yml
 templates:
 - devcontainer
 - github-paper
@@ -33,7 +34,6 @@ files:
 - .github/workflows/rhiza_paper.yml
 - .github/workflows/rhiza_release.yml
 - .github/workflows/rhiza_scorecard.yml
-- .github/workflows/rhiza_sync.yml
 - .github/workflows/rhiza_weekly.yml
 - .gitignore
 - .pre-commit-config.yaml
@@ -52,5 +52,5 @@ files:
 - pytest.ini
 - ruff.toml
 - tests/test_rhiza_packaging.py
-synced_at: '2026-11-25T17:44:01Z'
+synced_at: '2026-11-30T05:21:54Z'
 strategy: merge
