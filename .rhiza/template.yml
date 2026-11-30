@@ -21,3 +21,5 @@ exclude:
     - SECURITY.md
     # Contributor-facing GitHub meta doc: this repo's own, not the template's generic version.
     - .github/CONFIG.md
+    # Template auto-sync workflow: not wanted here; template updates are applied by hand.
+    - .github/workflows/rhiza_sync.yml
