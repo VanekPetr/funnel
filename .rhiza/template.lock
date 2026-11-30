@@ -6,6 +6,7 @@ include: []
 exclude:
 - SECURITY.md
 - .github/CONFIG.md
+- .github/workflows/rhiza_sync.yml
 templates:
 - devcontainer
 - github-paper
@@ -33,7 +34,6 @@ files:
 - .github/workflows/rhiza_paper.yml
 - .github/workflows/rhiza_release.yml
 - .github/workflows/rhiza_scorecard.yml
-- .github/workflows/rhiza_sync.yml
 - .github/workflows/rhiza_weekly.yml
 - .gitignore
 - .pre-commit-config.yaml
@@ -52,5 +52,5 @@ files:
 - pytest.ini
 - ruff.toml
 - tests/test_rhiza_packaging.py
-synced_at: '2026-11-30T05:21:19Z'
+synced_at: '2026-11-30T05:21:54Z'
 strategy: merge
