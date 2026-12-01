@@ -23,3 +23,5 @@ exclude:
     - .github/CONFIG.md
     # Template auto-sync workflow: not wanted here; template updates are applied by hand.
     - .github/workflows/rhiza_sync.yml
+    # Weekly template workflow: not wanted here.
+    - .github/workflows/rhiza_weekly.yml
