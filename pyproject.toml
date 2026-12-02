@@ -159,6 +159,12 @@ typechecker = "both"
 # version is dynamic and skips those two assertions; there is no older version to pin.
 pytest_rhiza = "pytest-rhiza==0.6.0"
 
+# matplotlib >= 3.11 puts the full text of every bundled license in its License metadata,
+# including FreeType's "FTL OR GPL-2.0-or-later". `pip-licenses --partial-match` then hits
+# "GPL" and fails the scan. FreeType is dual-licensed and matplotlib ships it under FTL,
+# so this is a false positive. rhiza-task still appends docutils itself (marimo).
+license-ignore-packages = ["matplotlib"]
+
 # Not set, on purpose — each of these matched rhiza-task 0.3.1's default exactly, so
 # naming it would add a maintenance surface without changing behaviour:
 #   source_folder ("src") and marimo_folder ("docs/notebooks") — from `.rhiza/.env`.
@@ -172,8 +178,6 @@ pytest_rhiza = "pytest-rhiza==0.6.0"
 #     is now the default. Restating it would be worse than omitting it: naming this setting
 #     *replaces* the default list, so the next person adding a package would silently drop
 #     mkdocstrings from the book build.
-#   license_ignore_packages — `marimo.mk` appended `docutils`; rhiza-task appends it itself
-#     whenever the marimo tasks are registered.
 #   deptry_ignore — `marimo.mk` appended `--ignore DEP004`; rhiza-task derives that too,
 #     when the marimo tasks are registered and the marimo folder exists.
 #   ci_os_matrix — `.rhiza/.env` deliberately left `RHIZA_CI_OS_MATRIX` unset so that
