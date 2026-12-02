@@ -163,7 +163,7 @@ pytest_rhiza = "pytest-rhiza==0.6.0"
 # including FreeType's "FTL OR GPL-2.0-or-later". `pip-licenses --partial-match` then hits
 # "GPL" and fails the scan. FreeType is dual-licensed and matplotlib ships it under FTL,
 # so this is a false positive. rhiza-task still appends docutils itself (marimo).
-license-ignore-packages = ["matplotlib"]
+license_ignore_packages = ["matplotlib"]
 
 # Not set, on purpose — each of these matched rhiza-task 0.3.1's default exactly, so
 # naming it would add a maintenance surface without changing behaviour:
